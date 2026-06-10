@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>co.edu.poligran.sudombia</groupId>
+    <artifactId>sudombia-modelo</artifactId>
+    <version>1.0</version>
+    <packaging>jar</packaging>
+
+    <name>SUDOMBIA - Capa de Modelo</name>
+    <description>
+        Clases del modelo con lógica de negocio del juego educativo SUDOMBIA
+        (Entrega 2 - Paradigmas de Programación, Politécnico Grancolombiano).
+    </description>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- Framework de pruebas unitarias JUnit 4 -->
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>4.13.2</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <!-- Ejecuta las pruebas unitarias: mvn test -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+
+            <!-- Genera la documentación Javadoc: mvn javadoc:javadoc -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.6.3</version>
+                <configuration>
+                    <encoding>UTF-8</encoding>
+                    <docencoding>UTF-8</docencoding>
+                    <charset>UTF-8</charset>
+                    <author>true</author>
+                    <version>true</version>
+                    <doctitle>SUDOMBIA: Un Sudoku por Colombia - Capa de Modelo</doctitle>
+                    <windowtitle>SUDOMBIA - Documentación del Modelo</windowtitle>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>
